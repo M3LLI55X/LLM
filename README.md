@@ -1,6 +1,6 @@
 # LLM and agent study notes
 
-English study notes based on [Xiaolin's interview notes](https://xiaolinnote.com/ai/) (小林面试笔记), a Chinese blog on LLMs and agents. Credit for the original material goes to its author. The notes here are condensed summaries, not translations; follow the links for the full articles and diagrams.
+
 
 ## Notes so far
 
@@ -163,3 +163,5 @@ Titles are translated; the links go to the Chinese originals.
 12. [Avoiding outdated code descriptions](https://xiaolinnote.com/ai/coding/stale_code_description.html)
 13. [Continuing work across sessions](https://xiaolinnote.com/ai/coding/session_handoff.html)
 14. [Permissions and risk control](https://xiaolinnote.com/ai/coding/permission_boundaries.html)
+
+ref: (https://xiaolinnote.com/ai/).
